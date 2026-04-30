@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Basic defaults so the page looks reasonable before Tailwind classes load */
+html,
+body {
+  height: 100%;
+}
+
